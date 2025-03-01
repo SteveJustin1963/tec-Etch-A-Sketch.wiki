@@ -1,4 +1,5 @@
 - https://www.instructables.com/VGA-Etch-a-Sketch-With-Arduino-Uno/
 - https://projecthub.arduino.cc/MrRoboto19/etch-a-sketch-hypercycloid-01b6b8
 - https://www.instructables.com/EtchABot-a-Versatile-CNC-Etch-a-Sketch/
+- https://www.geekmomprojects.com/etchabot-a-cnc-etch-a-sketch/
 - 
